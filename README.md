@@ -1,23 +1,5 @@
+<div align="center">
+  <img src="./assets/terminal.svg" alt="Retro terminal booting: Erick, Software Developer — Vue.js, Nuxt.js, TypeScript, PHP" width="100%" />
 
-```js
-// about me
-const about = {
-  currentRole: "Software Developer",
-  currentFocus: "Web development",
-  stack: ["vue.js", "nuxt.js", "typescript", "php"],
-  belief: "Code has the power to create innovative solutions and shape a better future 🌎☝️"
-};
-
-console.log("Welcome to my GitHub!");
-```
-
-<p align="center">
-  <h4>My Skills</h4>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=css,docker,figma,git,github,html,js,jest,linux,mysql,nextjs,nodejs,postgres,prisma,react,tailwind,ts,vscode,vercel,php,vuejs" />
-  </a>
-</p>
-
-
-
-
+  <img src="https://komarev.com/ghpvc/?username=ericksoumes&label=VISITORS&color=000000&style=flat-square" alt="visitor counter" />
+</div>

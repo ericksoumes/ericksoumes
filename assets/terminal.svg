@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="672" viewBox="0 0 800 672">
+<defs>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".28"/></pattern>
+<radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".7"/></radialGradient>
+<filter id="glow" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="scr"><rect x="20" y="20" width="760" height="632" rx="18"/></clipPath>
+</defs>
+<style>
+text{font-family:Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace;font-size:16px;fill:#33ff33;white-space:pre}
+@keyframes on{to{opacity:1}}@keyframes off{to{opacity:0}}@keyframes blink{50%{opacity:0}}
+@keyframes flicker{0%,100%{opacity:.97}50%{opacity:1}}
+.screen{animation:flicker .15s infinite}
+.l0{opacity:0;animation:on 0s 1.00s forwards}.c1{animation:ty1 1.35s steps(30) 1.52s forwards}@keyframes ty1{to{transform:translateX(293.0px)}}.k1{opacity:0;animation:on 0s 1.52s forwards, off 0s 3.17s forwards}.c2{animation:ty2 2.56s steps(57) 3.17s forwards}@keyframes ty2{to{transform:translateX(553.0px)}}.k2{opacity:0;animation:on 0s 3.17s forwards, off 0s 6.03s forwards}.c3{animation:ty3 1.12s steps(25) 6.04s forwards}@keyframes ty3{to{transform:translateX(244.8px)}}.k3{opacity:0;animation:on 0s 6.04s forwards, off 0s 7.96s forwards}.l5{opacity:0;animation:on 0s 8.08s forwards}.l6{opacity:0;animation:on 0s 8.28s forwards}.l7{opacity:0;animation:on 0s 8.48s forwards}.l8{opacity:0;animation:on 0s 8.68s forwards}.l9{opacity:0;animation:on 0s 8.88s forwards}.c11{animation:ty11 0.85s steps(19) 9.20s forwards}@keyframes ty11{to{transform:translateX(187.0px)}}.k11{opacity:0;animation:on 0s 9.20s forwards, off 0s 10.45s forwards}.l12{opacity:0;animation:on 0s 10.45s forwards}.l13{opacity:0;animation:on 0s 10.67s forwards}.l14{opacity:0;animation:on 0s 10.89s forwards}.l15{opacity:0;animation:on 0s 11.11s forwards}.c17{animation:ty17 0.68s steps(15) 11.75s forwards}@keyframes ty17{to{transform:translateX(148.5px)}}.k17{opacity:0;animation:on 0s 11.75s forwards, off 0s 12.83s forwards}.l18{opacity:0;animation:on 0s 12.83s forwards}.l19{opacity:0;animation:on 0s 13.05s forwards}.l20{opacity:0;animation:on 0s 13.27s forwards}.c22{animation:ty22 1.40s steps(31) 13.91s forwards}@keyframes ty22{to{transform:translateX(302.6px)}}.k22{opacity:0;animation:on 0s 13.91s forwards, off 0s 15.60s forwards}.l23{opacity:0;animation:on 0s 15.60s forwards}.fp{opacity:0;animation:on 0s 16.02s forwards}.cur{animation:on 0s 16.02s forwards, blink 1s steps(1) 16.02s infinite}
+</style>
+<rect width="800" height="672" rx="26" fill="#1b1b18"/>
+<g clip-path="url(#scr)">
+<rect x="20" y="20" width="760" height="632" fill="#050a05"/>
+<g class="screen" filter="url(#glow)" xml:space="preserve">
+<text class="l0" x="36" y="58">ERICK BIOS v1.0              (C) 2001 ERICK SYSTEMS, INC.</text>
+<text x="36" y="80">MEMORY TEST ....... 262144K OK</text>
+<text x="36" y="102">DETECTING DEVICES . [VUE.JS] [NUXT.JS] [TYPESCRIPT] [PHP]</text>
+<text x="36" y="124">BOOTING FROM DRIVE A: ...</text>
+<text class="l5" font-weight="bold" x="36" y="168">     _____      _      _    </text>
+<text class="l6" font-weight="bold" x="36" y="190">    | ____|_ __(_) ___| | __</text>
+<text class="l7" font-weight="bold" x="36" y="212">    |  _| | '__| |/ __| |/ /</text>
+<text class="l8" font-weight="bold" x="36" y="234">    | |___| |  | | (__|   &lt; </text>
+<text class="l9" font-weight="bold" x="36" y="256">    |_____|_|  |_|\___|_|\_\</text>
+<text x="36" y="300">C:\&gt; TYPE ABOUT.TXT</text>
+<text class="l12" x="36" y="322">ROLE ...... SOFTWARE DEVELOPER</text>
+<text class="l13" x="36" y="344">FOCUS ..... WEB DEVELOPMENT</text>
+<text class="l14" x="36" y="366">BELIEF .... CODE HAS THE POWER TO CREATE INNOVATIVE SOLUTIONS</text>
+<text class="l15" x="36" y="388">            AND SHAPE A BETTER FUTURE.</text>
+<text x="36" y="432">C:\&gt; DIR SKILLS</text>
+<text class="l18" x="36" y="454">VUE.JS    NUXT.JS   REACT     NEXT.JS   TAILWIND  HTML/CSS</text>
+<text class="l19" x="36" y="476">TS        JS        PHP       NODE.JS   PRISMA    JEST</text>
+<text class="l20" x="36" y="498">POSTGRES  MYSQL     DOCKER    LINUX     GIT       FIGMA</text>
+<text x="36" y="542">C:\&gt; ECHO WELCOME TO MY GITHUB!</text>
+<text class="l23" x="36" y="564">WELCOME TO MY GITHUB!</text>
+<text class="fp" x="36" y="586">C:\&gt;</text><rect class="fp cur" x="93.8" y="572" width="9.6" height="18" fill="#33ff33"/>
+</g>
+<g class="c1"><rect x="35" y="63" width="760" height="22" fill="#050a05"/><rect class="k1" x="36" y="66" width="9.6" height="18" fill="#33ff33"/></g>
+<g class="c2"><rect x="35" y="85" width="760" height="22" fill="#050a05"/><rect class="k2" x="36" y="88" width="9.6" height="18" fill="#33ff33"/></g>
+<g class="c3"><rect x="35" y="107" width="760" height="22" fill="#050a05"/><rect class="k3" x="36" y="110" width="9.6" height="18" fill="#33ff33"/></g>
+<g class="c11"><rect x="35" y="283" width="760" height="22" fill="#050a05"/><rect class="k11" x="36" y="286" width="9.6" height="18" fill="#33ff33"/></g>
+<g class="c17"><rect x="35" y="415" width="760" height="22" fill="#050a05"/><rect class="k17" x="36" y="418" width="9.6" height="18" fill="#33ff33"/></g>
+<g class="c22"><rect x="35" y="525" width="760" height="22" fill="#050a05"/><rect class="k22" x="36" y="528" width="9.6" height="18" fill="#33ff33"/></g>
+<rect x="20" y="20" width="760" height="632" fill="url(#scan)"/>
+<rect x="20" y="20" width="760" height="632" fill="url(#vig)"/>
+</g>
+<circle cx="768" cy="662" r="3" fill="#33ff33" filter="url(#glow)"/>
+</svg>
